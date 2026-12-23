@@ -1,3 +1,4 @@
+# Requires Python 3.12 or newer (numpy and scipy below do not install on 3.11)
 numpy==2.5.4
 pandas==3.0.6
 scipy==1.18.1
@@ -6,4 +7,5 @@ imbalanced-learn==0.14.2
 statsmodels==0.15.0
 matplotlib==3.11.2
 joblib==1.6.0
+# only for build_report.py (then run: playwright install chromium)
 playwright==1.63.0
