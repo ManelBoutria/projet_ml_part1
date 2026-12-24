@@ -1,0 +1,15 @@
+rule_id,columns_or_rows,action,reason,evidence,rule_type,applied_in
+R01,irrigation_status,remove column,encodes the target (target leakage),"irrigation_status == 'On' for 3557 rows, Dry_Stress for 3557 rows, 3557 rows are both (On <=> Dry_Stress)",fixed,Phase 1 (data_clean.csv)
+R02,irrigation_amount_l,remove column,"non-zero only when irrigation is On, so it reveals the target",non-zero while Off: 0 rows; zero while On: 0 rows,fixed,Phase 1 (data_clean.csv)
+R03,water_flow_rate_l_min,remove column,"non-zero only when irrigation is On, so it reveals the target",non-zero while Off: 0 rows,fixed,Phase 1 (data_clean.csv)
+R04,"sensor_node_id, field_zone, latitude, longitude",move to data_metadata.csv (not predictors),identifiers / location metadata: sensor and zone labels are not reliable independent groups and coordinates change from record to record; kept for audit and for the spatial diagnostics only,"30 sensors, 5 zones; zones per sensor: 5-5; 15000 distinct (lat, lon) pairs for 15000 rows, median 492 per sensor",fixed,Phase 1 (data_metadata.csv)
+R05,row_id,create,permanent identifier of every original observation,row_id = 0-based row position in the original csv; unchanged by sorting / filtering / feature generation,fixed,Phase 1
+R06,all rows,no removal,no duplicated observations,duplicated rows=0; duplicated keys=0; duplicated timestamps=0,fixed,Phase 1
+R07,all columns,no imputation in data_clean.csv,no missing values in the source; any imputer is fitted inside each fold if needed (e.g. lag features),missing cells=0,learned,"Phase 4 (pipeline, per fold)"
+R08,numeric sensor columns,no row removal,no physically impossible value,invalid values=0 (limits: PHYSICAL_LIMITS),fixed,Phase 1
+R09,numeric sensor columns,no clipping in data_clean.csv; no automatic deletion of extremes,extreme values may be genuine stress events; thresholds are learned on the training fold only,"zero-inflated columns are never clipped (IQR = 0): rainfall_mm: 85.4% zeros, IQR=0.00; solar_radiation_w_m2: 54.2% zeros, IQR=474.79; light_intensity_lux: 54.2% zeros, IQR=46845.41",learned,"Phase 4 (OutlierClipper, per fold)"
+R10,numeric sensor columns,no scaling in data_clean.csv,scaler statistics are learned on the training fold only; applied to scale-sensitive models only,see outlier_scaling_* result files,learned,"Phase 4 (pipeline, per fold)"
+R11,"crop_type, growth_stage, sensor_status",kept as raw text in data_clean.csv,< 10 modalities: one-hot encoder fitted on the training fold (handle_unknown='ignore'),crop_type: 5 modalities; growth_stage: 5 modalities; sensor_status: 3 modalities,learned,"Phase 4 (pipeline, per fold)"
+R12,timestamp,kept (not a predictor),used for chronological splits and temporal features,range 2024-01-01 00:00:00 -> 2024-11-08 11:30:00; regular 30-min grid: True,fixed,Phase 1
+R13,environmental_condition,kept unchanged,classification target,Optimal=6383; Dry_Stress=3557; Adverse=3361; High_Humidity=1094; Heat_Stress=605,fixed,Phase 1
+R14,classes,no resampling in data_clean.csv,rebalancing is applied to training folds only,imbalance ratio 10.55:1 (> 3:1),learned,"Phase 4 (imblearn pipeline, per fold)"

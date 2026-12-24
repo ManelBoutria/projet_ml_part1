@@ -1,0 +1,21 @@
+{
+  "source_columns": [
+    "timestamp",
+    "sensor_node_id",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_moisture_pct"
+  ],
+  "formulas": {
+    "hour_sin": "sin(2*pi*hour/24)",
+    "hour_cos": "cos(2*pi*hour/24)",
+    "lagk": "k-th previous reading of the same sensor",
+    "roll6_mean": "mean of the 6 previous readings of the same sensor"
+  },
+  "lag_direction": "past only",
+  "grouped_by_sensor": true,
+  "boundary_handling": "rows without history are NaN, imputed by the training-fold median",
+  "availability_assumption": "earlier readings of the sensor are available at prediction time; no target is used",
+  "limitation": "sensor readings are irregularly spaced (median about 10.5 h) and sensor metadata are unstable",
+  "sensitivity_variant": "temporal_features_global.csv"
+}

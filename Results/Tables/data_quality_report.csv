@@ -1,0 +1,50 @@
+scope,item,value,status,detail
+dataset,n_rows,15000,INFO,
+dataset,n_columns (source),32,INFO,
+dataset,duplicated rows (all columns),0,OK,
+dataset,"duplicated keys ('timestamp', 'sensor_node_id', 'field_zone')",0,OK,
+dataset,missing cells (total),0,OK,
+dataset,physically invalid values (total),0,OK,limits: PHYSICAL_LIMITS in outliers_scaling.py
+timestamp,unparseable timestamps,0,OK,
+timestamp,rows in chronological order,True,OK,
+timestamp,duplicated timestamps,0,OK,the dataset is one global series (one row per time step)
+timestamp,first / last timestamp,2024-01-01 00:00:00 / 2024-11-08 11:30:00,INFO,
+timestamp,intervals equal to 30 min,14999,INFO,
+timestamp,intervals different from 30 min,0,OK,
+timestamp,missing intervals (gaps),0,OK,
+timestamp,expected rows if regular / observed,15000 / 15000,OK,
+timestamp,regular 30-min grid,True,OK,48 rows = 24 h is valid only if True
+target,classes,5,INFO,"Optimal=6383, Dry_Stress=3557, Adverse=3361, High_Humidity=1094, Heat_Stress=605"
+target,imbalance ratio (majority:minority),10.55,WARNING,project rule: rebalancing considered only if > 3:1
+column,timestamp,dtype=str; missing=0; unique=15000,OK,
+column,sensor_node_id,dtype=str; missing=0; unique=30,OK,
+column,field_zone,dtype=str; missing=0; unique=5,OK,
+column,latitude,dtype=float64; missing=0; unique=14957,OK,
+column,longitude,dtype=float64; missing=0; unique=14929,OK,
+column,crop_type,dtype=str; missing=0; unique=5,OK,
+column,growth_stage,dtype=str; missing=0; unique=5,OK,
+column,air_temperature_c,dtype=float64; missing=0; unique=1929,OK,"invalid (outside (-50, 60))=0"
+column,relative_humidity_pct,dtype=float64; missing=0; unique=4780,OK,"invalid (outside (0, 100))=0"
+column,soil_temperature_c,dtype=float64; missing=0; unique=2041,OK,"invalid (outside (-20, 70))=0"
+column,soil_moisture_pct,dtype=float64; missing=0; unique=5471,OK,"invalid (outside (0, 100))=0"
+column,soil_ph,dtype=float64; missing=0; unique=396,OK,"invalid (outside (0, 14))=0"
+column,soil_ec_ds_m,dtype=float64; missing=0; unique=301,OK,"invalid (outside (0, None))=0"
+column,nitrogen_mg_kg,dtype=float64; missing=0; unique=7452,OK,"invalid (outside (0, None))=0"
+column,phosphorus_mg_kg,dtype=float64; missing=0; unique=5435,OK,"invalid (outside (0, None))=0"
+column,potassium_mg_kg,dtype=float64; missing=0; unique=7459,OK,"invalid (outside (0, None))=0"
+column,atmospheric_pressure_hpa,dtype=float64; missing=0; unique=3147,OK,"invalid (outside (300, 1100))=0"
+column,solar_radiation_w_m2,dtype=float64; missing=0; unique=6582,OK,"invalid (outside (0, 1500))=0"
+column,light_intensity_lux,dtype=float64; missing=0; unique=6821,OK,"invalid (outside (0, 150000))=0"
+column,wind_speed_m_s,dtype=float64; missing=0; unique=1044,OK,"invalid (outside (0, 75))=0"
+column,wind_direction_deg,dtype=float64; missing=0; unique=12189,OK,"invalid (outside (0, 360))=0"
+column,rainfall_mm,dtype=float64; missing=0; unique=1236,OK,"invalid (outside (0, None))=0"
+column,leaf_wetness_pct,dtype=float64; missing=0; unique=4704,OK,"invalid (outside (0, 100))=0"
+column,co2_ppm,dtype=float64; missing=0; unique=9895,OK,"invalid (outside (250, 5000))=0"
+column,evapotranspiration_mm,dtype=float64; missing=0; unique=512,OK,"invalid (outside (0, None))=0"
+column,irrigation_status,dtype=str; missing=0; unique=2,OK,
+column,irrigation_amount_l,dtype=float64; missing=0; unique=2807,OK,
+column,water_flow_rate_l_min,dtype=float64; missing=0; unique=1217,OK,
+column,battery_level_pct,dtype=float64; missing=0; unique=5376,OK,"invalid (outside (0, 100))=0"
+column,signal_strength_dbm,dtype=float64; missing=0; unique=4737,OK,"invalid (outside (-120, 0))=0"
+column,sensor_status,dtype=str; missing=0; unique=3,OK,
+column,environmental_condition,dtype=str; missing=0; unique=5,OK,

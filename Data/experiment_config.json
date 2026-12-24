@@ -1,0 +1,184 @@
+{
+  "models": {
+    "logreg": "LogisticRegression(max_iter=1000)",
+    "rf": "RandomForestClassifier(n_estimators=100)"
+  },
+  "seed": 42,
+  "strategies": [
+    "stratified5",
+    "temporal",
+    "spatial_sensor",
+    "spatial_zone"
+  ],
+  "configs": {
+    "C1_basic": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "reference",
+      "data": "base"
+    },
+    "C2_impute_median": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "median"
+      },
+      "ref": "C2_impute_median",
+      "component": "imputation (5% artificial missing)",
+      "data": "missing"
+    },
+    "C2_impute_mean": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "mean"
+      },
+      "ref": "C2_impute_median",
+      "component": "imputation",
+      "data": "missing"
+    },
+    "C2_impute_knn": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "knn"
+      },
+      "ref": "C2_impute_median",
+      "component": "imputation",
+      "data": "missing"
+    },
+    "C3_scale_standard": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "standard",
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "scaling",
+      "data": "base"
+    },
+    "C3_scale_robust": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "robust",
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "scaling",
+      "data": "base"
+    },
+    "C4_clip_iqr": {
+      "kw": {
+        "scale": false,
+        "clip": true,
+        "imputer": "median",
+        "clip_method": "iqr"
+      },
+      "ref": "C1_basic",
+      "component": "outliers",
+      "data": "base"
+    },
+    "C4_clip_winsor": {
+      "kw": {
+        "scale": false,
+        "clip": true,
+        "imputer": "median",
+        "clip_method": "winsor"
+      },
+      "ref": "C1_basic",
+      "component": "outliers",
+      "data": "base"
+    },
+    "C5_temporal": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "per-sensor temporal features",
+      "data": "lags"
+    },
+    "X_temporal_global": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "sensitivity: global-series lags",
+      "data": "lags_global"
+    },
+    "X_no_soil_moisture": {
+      "kw": {
+        "scale": false,
+        "clip": false,
+        "imputer": "median"
+      },
+      "ref": "C1_basic",
+      "component": "sensitivity: soil_moisture removed",
+      "data": "no_sm"
+    },
+    "S_clip_iqr": {
+      "kw": {
+        "scale": true,
+        "clip": true,
+        "scaler": "standard",
+        "imputer": "median"
+      },
+      "ref": "C3_scale_standard",
+      "component": "outliers (scaled)",
+      "data": "base"
+    },
+    "S_temporal": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "standard",
+        "imputer": "median"
+      },
+      "ref": "C3_scale_standard",
+      "component": "per-sensor temporal features (scaled)",
+      "data": "lags"
+    },
+    "S_impute_median": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "standard",
+        "imputer": "median"
+      },
+      "ref": "S_impute_median",
+      "component": "imputation (scaled)",
+      "data": "missing"
+    },
+    "S_impute_knn": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "standard",
+        "imputer": "knn"
+      },
+      "ref": "S_impute_median",
+      "component": "imputation (scaled)",
+      "data": "missing"
+    },
+    "S_no_soil_moisture": {
+      "kw": {
+        "scale": true,
+        "clip": false,
+        "scaler": "standard",
+        "imputer": "median"
+      },
+      "ref": "C3_scale_standard",
+      "component": "sensitivity: soil_moisture removed",
+      "data": "no_sm"
+    }
+  }
+}

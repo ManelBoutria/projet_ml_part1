@@ -1,0 +1,9 @@
+{
+ "splitter": "GroupKFold",
+ "n_splits": 5,
+ "grouping_columns": [
+  "sensor_node_id",
+  "field_zone"
+ ],
+ "dataset_version": "data_clean.csv v1.0"
+}

@@ -1,0 +1,163 @@
+x,y,series,lag_steps,lag_hours,correlation,direction,selected,interpretation
+solar_radiation_w_m2,air_temperature_c,global,-12,-6.0,0.0060808707689438786,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-11,-5.5,0.11080547892368403,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-10,-5.0,0.2182401046201463,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-9,-4.5,0.3144691787294856,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-8,-4.0,0.41137124057804797,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-7,-3.5,0.4967071493214694,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-6,-3.0,0.5801483238640718,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-5,-2.5,0.6445701410167907,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-4,-2.0,0.7093377129592903,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-3,-1.5,0.7503105406759674,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-2,-1.0,0.7897866925895709,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,-1,-0.5,0.8051665068988336,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,air_temperature_c,global,0,0.0,0.8181180677127466,same_time,True,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,1,0.5,0.8055031369293219,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,2,1.0,0.7904740125823537,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,3,1.5,0.7490471674337783,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,4,2.0,0.7100561060224145,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,5,2.5,0.6441134088195138,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,6,3.0,0.5789986684726248,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,7,3.5,0.4962690080554568,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,8,4.0,0.4108520157422433,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,9,4.5,0.31218731947330747,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,10,5.0,0.21250942104206447,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,11,5.5,0.10868547447579771,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,global,12,6.0,-0.0005885996887098416,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,air_temperature_c,per_sensor,1,,0.04471165702092291,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+solar_radiation_w_m2,air_temperature_c,per_sensor,2,,-0.05138945174443336,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+solar_radiation_w_m2,soil_temperature_c,global,-12,-6.0,0.007283413016563028,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-11,-5.5,0.10766360326547962,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-10,-5.0,0.21030714787348628,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-9,-4.5,0.30292727828124455,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-8,-4.0,0.39635346417104594,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-7,-3.5,0.4782793389230174,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-6,-3.0,0.5590705500501996,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-5,-2.5,0.6208698872313004,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-4,-2.0,0.6829345860049655,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-3,-1.5,0.7220829760504643,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-2,-1.0,0.7609838934803621,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,-1,-0.5,0.7765228726551585,FUTURE_to_present,False,not usable: needs future values
+solar_radiation_w_m2,soil_temperature_c,global,0,0.0,0.7885366666992604,same_time,True,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,1,0.5,0.7750939366780643,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,2,1.0,0.761414314209877,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,3,1.5,0.7200272815256549,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,4,2.0,0.6829467308203697,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,5,2.5,0.6187911274000711,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,6,3.0,0.5576006653009414,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,7,3.5,0.477328547713996,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,8,4.0,0.3934863247742443,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,9,4.5,0.29939215003330066,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,10,5.0,0.2039845615536674,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,11,5.5,0.10296125717129172,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,global,12,6.0,-0.003484944565711401,past_to_present,False,usable if x is observed
+solar_radiation_w_m2,soil_temperature_c,per_sensor,1,,0.04011932815800696,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+solar_radiation_w_m2,soil_temperature_c,per_sensor,2,,-0.048017884732731386,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,relative_humidity_pct,global,-12,-6.0,0.001529243629264417,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-11,-5.5,-0.0968032844584623,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-10,-5.0,-0.19227288435482287,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-9,-4.5,-0.2893852368552408,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-8,-4.0,-0.3776999763797246,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-7,-3.5,-0.46059384944449827,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-6,-3.0,-0.5425456462460608,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-5,-2.5,-0.6017984118030755,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-4,-2.0,-0.6637508211150952,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-3,-1.5,-0.704534758652811,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-2,-1.0,-0.7384186093274974,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,-1,-0.5,-0.7576315517242129,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,relative_humidity_pct,global,0,0.0,-0.766704648800216,same_time,True,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,1,0.5,-0.7603922848184544,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,2,1.0,-0.7454669985531401,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,3,1.5,-0.705869941672778,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,4,2.0,-0.6667363505882226,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,5,2.5,-0.6089722040456245,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,6,3.0,-0.5456747033119782,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,7,3.5,-0.4625518333614149,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,8,4.0,-0.3815781028950716,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,9,4.5,-0.29573304079061485,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,10,5.0,-0.1998827003548697,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,11,5.5,-0.10235057352365554,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,global,12,6.0,-0.0037619483189694812,past_to_present,False,usable if x is observed
+air_temperature_c,relative_humidity_pct,per_sensor,1,,-0.03904255893666218,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,relative_humidity_pct,per_sensor,2,,0.04651140030099398,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,soil_temperature_c,global,-12,-6.0,0.00208619291931925,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-11,-5.5,0.10781904242097597,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-10,-5.0,0.21273146291931022,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-9,-4.5,0.3099694588920904,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-8,-4.0,0.410050440010369,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-7,-3.5,0.4949749469484524,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-6,-3.0,0.5797611207596465,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-5,-2.5,0.6495304688281901,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-4,-2.0,0.7103223774705286,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-3,-1.5,0.7499220708281342,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-2,-1.0,0.7930916305186104,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,-1,-0.5,0.8093058373358281,FUTURE_to_present,False,not usable: needs future values
+air_temperature_c,soil_temperature_c,global,0,0.0,0.9610174294808482,same_time,True,usable if x is observed
+air_temperature_c,soil_temperature_c,global,1,0.5,0.8085092839755819,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,2,1.0,0.7920111722646889,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,3,1.5,0.7469954982407082,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,4,2.0,0.70878561394519,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,5,2.5,0.64668325035392,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,6,3.0,0.5770590686523962,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,7,3.5,0.4954182846784436,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,8,4.0,0.40928447720016264,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,9,4.5,0.3057116976982304,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,10,5.0,0.2093820983686497,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,11,5.5,0.10422080177383322,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,global,12,6.0,-0.0030059947409222473,past_to_present,False,usable if x is observed
+air_temperature_c,soil_temperature_c,per_sensor,1,,0.04281676093452341,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,soil_temperature_c,per_sensor,2,,-0.04369961656122039,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+relative_humidity_pct,soil_moisture_pct,global,-12,-6.0,-0.01003427470643727,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-11,-5.5,-0.008122228878042011,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-10,-5.0,-0.004135902033642172,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-9,-4.5,-0.01735851427271956,FUTURE_to_present,True,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-8,-4.0,-0.010765400168484403,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-7,-3.5,-0.000689018012612481,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-6,-3.0,-0.008423069822321909,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-5,-2.5,-0.003422455358334608,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-4,-2.0,-0.00555400620724535,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-3,-1.5,-0.005226103013143759,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-2,-1.0,-0.005769104619634568,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,-1,-0.5,0.0021460997071054443,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,0,0.0,-0.004233052895330033,same_time,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,1,0.5,0.004564454184073082,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,2,1.0,0.007624394438460067,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,3,1.5,0.001299024660136368,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,4,2.0,0.01228287003879958,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,5,2.5,0.009093443446382188,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,6,3.0,-0.0013131524601557542,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,7,3.5,0.00041161545100341305,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,8,4.0,0.011328436542982837,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,9,4.5,0.006015040994300659,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,10,5.0,0.00682270416748784,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,11,5.5,0.014692685785840794,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,global,12,6.0,-0.0022185918868791467,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+relative_humidity_pct,soil_moisture_pct,per_sensor,1,,0.008949853257676058,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+relative_humidity_pct,soil_moisture_pct,per_sensor,2,,-0.007240850690976376,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,soil_moisture_pct,global,-12,-6.0,0.010200533981358673,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-11,-5.5,0.008489702310802833,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-10,-5.0,0.0007895704075377101,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-9,-4.5,0.007575819987521443,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-8,-4.0,0.007912441772412642,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-7,-3.5,0.003615740505177481,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-6,-3.0,0.002058758766433768,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-5,-2.5,0.0021000370887405357,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-4,-2.0,0.0010791866093847822,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-3,-1.5,0.004707618768370314,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-2,-1.0,-0.002101543900002265,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,-1,-0.5,0.00021080539873546202,FUTURE_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,0,0.0,-0.002335430444070353,same_time,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,1,0.5,0.0023560267007597183,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,2,1.0,-0.009943765791105223,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,3,1.5,-0.00405772805981872,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,4,2.0,-0.00574227317918463,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,5,2.5,-0.01175140902858263,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,6,3.0,-0.014410984577730003,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,7,3.5,-0.01337927480991418,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,8,4.0,-0.008082766620880257,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,9,4.5,-0.009015364837453195,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,10,5.0,-0.006754731987629055,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,11,5.5,-0.015516535089649506,past_to_present,True,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,global,12,6.0,-0.009713685520649794,past_to_present,False,negligible relationship (|r|<0.05): no lag justified
+air_temperature_c,soil_moisture_pct,per_sensor,1,,-0.008331234820634779,past_to_present,False,k-th previous reading of the sensor; spacing irregular
+air_temperature_c,soil_moisture_pct,per_sensor,2,,0.0034238021269515566,past_to_present,False,k-th previous reading of the sensor; spacing irregular

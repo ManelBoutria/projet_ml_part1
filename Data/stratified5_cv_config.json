@@ -1,0 +1,7 @@
+{
+ "n_splits": 5,
+ "shuffle": true,
+ "random_state": 42,
+ "use": "Step 11",
+ "dataset_version": "data_clean.csv v1.0"
+}

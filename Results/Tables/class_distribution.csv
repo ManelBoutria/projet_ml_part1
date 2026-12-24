@@ -1,0 +1,6 @@
+class,count,percentage,ratio_majority_to_class,is_majority
+Optimal,6383,42.55,1.0,True
+Dry_Stress,3557,23.71,1.79,False
+Adverse,3361,22.41,1.9,False
+High_Humidity,1094,7.29,5.83,False
+Heat_Stress,605,4.03,10.55,False

@@ -1,0 +1,7 @@
+{
+ "n_splits": 10,
+ "n_repeats": 3,
+ "random_state": 42,
+ "target": "environmental_condition",
+ "dataset_version": "data_clean.csv v1.0"
+}

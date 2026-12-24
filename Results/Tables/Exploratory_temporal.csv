@@ -1,0 +1,90 @@
+section,variable,statistic,value,p_value,interpretation
+time_axis,timestamp,count,15000,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,min,2024-01-01 00:00:00,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,max,2024-11-08 11:30:00,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,duplicates,0,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,chronological,True,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,dominant_interval,0 days 00:30:00,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,irregular_intervals,0,,regular 30-minute series; no artificial rows created
+time_axis,timestamp,missing_intervals,0,,regular 30-minute series; no artificial rows created
+ADF,air_temperature_c,p (H0: unit root),,0.0,rejects unit root
+KPSS,air_temperature_c,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,air_temperature_c,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,air_temperature_c,lag1 / lag2,0.840 / 0.399,,selected lags 1-2
+ADF,relative_humidity_pct,p (H0: unit root),,0.0,rejects unit root
+KPSS,relative_humidity_pct,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,relative_humidity_pct,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,relative_humidity_pct,lag1 / lag2,0.684 / 0.378,,selected lags 1-2
+ADF,soil_temperature_c,p (H0: unit root),,0.0,rejects unit root
+KPSS,soil_temperature_c,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,soil_temperature_c,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,soil_temperature_c,lag1 / lag2,0.779 / 0.397,,selected lags 1-2
+ADF,soil_moisture_pct,p (H0: unit root),,0.0,rejects unit root
+KPSS,soil_moisture_pct,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,soil_moisture_pct,p (H0: no autocorrelation),,0.15441964395941604,no dependence detected
+PACF,soil_moisture_pct,lag1 / lag2,-0.006 / -0.003,,
+ADF,soil_ph,p (H0: unit root),,0.0,rejects unit root
+KPSS,soil_ph,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,soil_ph,p (H0: no autocorrelation),,0.4187974321148171,no dependence detected
+PACF,soil_ph,lag1 / lag2,0.011 / -0.016,,
+ADF,soil_ec_ds_m,p (H0: unit root),,0.0,rejects unit root
+KPSS,soil_ec_ds_m,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,soil_ec_ds_m,p (H0: no autocorrelation),,0.3634551104384528,no dependence detected
+PACF,soil_ec_ds_m,lag1 / lag2,-0.004 / 0.002,,
+ADF,nitrogen_mg_kg,p (H0: unit root),,0.0,rejects unit root
+KPSS,nitrogen_mg_kg,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,nitrogen_mg_kg,p (H0: no autocorrelation),,0.06793560450280052,no dependence detected
+PACF,nitrogen_mg_kg,lag1 / lag2,0.006 / -0.007,,
+ADF,phosphorus_mg_kg,p (H0: unit root),,0.0,rejects unit root
+KPSS,phosphorus_mg_kg,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,phosphorus_mg_kg,p (H0: no autocorrelation),,0.37733860139503406,no dependence detected
+PACF,phosphorus_mg_kg,lag1 / lag2,0.007 / 0.014,,
+ADF,potassium_mg_kg,p (H0: unit root),,0.0,rejects unit root
+KPSS,potassium_mg_kg,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,potassium_mg_kg,p (H0: no autocorrelation),,0.46092939191982957,no dependence detected
+PACF,potassium_mg_kg,lag1 / lag2,-0.008 / -0.012,,
+ADF,atmospheric_pressure_hpa,p (H0: unit root),,0.0,rejects unit root
+KPSS,atmospheric_pressure_hpa,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,atmospheric_pressure_hpa,p (H0: no autocorrelation),,0.1763825842201795,no dependence detected
+PACF,atmospheric_pressure_hpa,lag1 / lag2,-0.012 / -0.009,,
+ADF,solar_radiation_w_m2,p (H0: unit root),,0.0,rejects unit root
+KPSS,solar_radiation_w_m2,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,solar_radiation_w_m2,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,solar_radiation_w_m2,lag1 / lag2,0.922 / 0.307,,selected lags 1-2
+ADF,light_intensity_lux,p (H0: unit root),,0.0,rejects unit root
+KPSS,light_intensity_lux,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,light_intensity_lux,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,light_intensity_lux,lag1 / lag2,0.903 / 0.334,,selected lags 1-2
+ADF,wind_speed_m_s,p (H0: unit root),,0.0,rejects unit root
+KPSS,wind_speed_m_s,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,wind_speed_m_s,p (H0: no autocorrelation),,0.7440276483542885,no dependence detected
+PACF,wind_speed_m_s,lag1 / lag2,0.011 / 0.001,,
+ADF,wind_direction_deg,p (H0: unit root),,0.0,rejects unit root
+KPSS,wind_direction_deg,p (H0: level-stationary),,0.07737935649921637,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,wind_direction_deg,p (H0: no autocorrelation),,0.23751532440560819,no dependence detected
+PACF,wind_direction_deg,lag1 / lag2,-0.001 / -0.005,,
+ADF,rainfall_mm,p (H0: unit root),,0.0,rejects unit root
+KPSS,rainfall_mm,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,rainfall_mm,p (H0: no autocorrelation),,0.29425055165827263,no dependence detected
+PACF,rainfall_mm,lag1 / lag2,0.003 / -0.017,,
+ADF,leaf_wetness_pct,p (H0: unit root),,0.0,rejects unit root
+KPSS,leaf_wetness_pct,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,leaf_wetness_pct,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,leaf_wetness_pct,lag1 / lag2,0.280 / 0.213,,selected lags 1-2
+ADF,co2_ppm,p (H0: unit root),,0.0,rejects unit root
+KPSS,co2_ppm,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,co2_ppm,p (H0: no autocorrelation),,0.04115232980876012,serial dependence
+PACF,co2_ppm,lag1 / lag2,0.009 / -0.009,,
+ADF,evapotranspiration_mm,p (H0: unit root),,0.0,rejects unit root
+KPSS,evapotranspiration_mm,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,evapotranspiration_mm,p (H0: no autocorrelation),,0.0,serial dependence
+PACF,evapotranspiration_mm,lag1 / lag2,0.937 / 0.302,,selected lags 1-2
+ADF,battery_level_pct,p (H0: unit root),,0.0,rejects unit root
+KPSS,battery_level_pct,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,battery_level_pct,p (H0: no autocorrelation),,0.26984236588181953,no dependence detected
+PACF,battery_level_pct,lag1 / lag2,0.001 / 0.006,,
+ADF,signal_strength_dbm,p (H0: unit root),,0.0,rejects unit root
+KPSS,signal_strength_dbm,p (H0: level-stationary),,0.1,stationarity not rejected (p is bounded to 0.01-0.10)
+Ljung-Box lag 48,signal_strength_dbm,p (H0: no autocorrelation),,0.6107522868617654,no dependence detected
+PACF,signal_strength_dbm,lag1 / lag2,-0.018 / 0.001,,
+drift,environmental_condition,chi2 class x month,,0.6677835206180254,no drift detected

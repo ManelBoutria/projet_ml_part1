@@ -1,0 +1,153 @@
+{
+  "source": {
+    "filename": "precision_agriculture_dataset.csv",
+    "url": "https://www.kaggle.com/datasets/colabsss/precision-agriculture-monitoring-dataset",
+    "sha256": "8eb3423cde2e45f67fec5585a7f56e2842dade6ebd5f556b58d17613defe10a9",
+    "size_bytes": 3254957
+  },
+  "n_rows": 15000,
+  "n_columns_source": 32,
+  "columns_source": [
+    "timestamp",
+    "sensor_node_id",
+    "field_zone",
+    "latitude",
+    "longitude",
+    "crop_type",
+    "growth_stage",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm",
+    "irrigation_status",
+    "irrigation_amount_l",
+    "water_flow_rate_l_min",
+    "battery_level_pct",
+    "signal_strength_dbm",
+    "sensor_status",
+    "environmental_condition"
+  ],
+  "target": "environmental_condition",
+  "classes": [
+    "Optimal",
+    "Dry_Stress",
+    "Adverse",
+    "High_Humidity",
+    "Heat_Stress"
+  ],
+  "row_id": {
+    "definition": "0-based row position in the original csv; same number as 'index' in results/splits/*.csv; never changed by sorting, filtering or feature generation",
+    "first": 0,
+    "last": 14999
+  },
+  "timestamp": {
+    "column": "timestamp",
+    "first": "2024-01-01 00:00:00",
+    "last": "2024-11-08 11:30:00",
+    "frequency": "30min",
+    "regular_grid": true,
+    "n_missing_intervals": 0
+  },
+  "data_clean": {
+    "file": "data_clean.csv",
+    "columns": [
+      "row_id",
+      "timestamp",
+      "environmental_condition",
+      "crop_type",
+      "growth_stage",
+      "air_temperature_c",
+      "relative_humidity_pct",
+      "soil_temperature_c",
+      "soil_moisture_pct",
+      "soil_ph",
+      "soil_ec_ds_m",
+      "nitrogen_mg_kg",
+      "phosphorus_mg_kg",
+      "potassium_mg_kg",
+      "atmospheric_pressure_hpa",
+      "solar_radiation_w_m2",
+      "light_intensity_lux",
+      "wind_speed_m_s",
+      "wind_direction_deg",
+      "rainfall_mm",
+      "leaf_wetness_pct",
+      "co2_ppm",
+      "evapotranspiration_mm",
+      "battery_level_pct",
+      "signal_strength_dbm",
+      "sensor_status"
+    ],
+    "predictors": [
+      "crop_type",
+      "growth_stage",
+      "air_temperature_c",
+      "relative_humidity_pct",
+      "soil_temperature_c",
+      "soil_moisture_pct",
+      "soil_ph",
+      "soil_ec_ds_m",
+      "nitrogen_mg_kg",
+      "phosphorus_mg_kg",
+      "potassium_mg_kg",
+      "atmospheric_pressure_hpa",
+      "solar_radiation_w_m2",
+      "light_intensity_lux",
+      "wind_speed_m_s",
+      "wind_direction_deg",
+      "rainfall_mm",
+      "leaf_wetness_pct",
+      "co2_ppm",
+      "evapotranspiration_mm",
+      "battery_level_pct",
+      "signal_strength_dbm",
+      "sensor_status"
+    ],
+    "removed_leakage": [
+      "irrigation_status",
+      "irrigation_amount_l",
+      "water_flow_rate_l_min"
+    ]
+  },
+  "data_metadata": {
+    "file": "data_metadata.csv",
+    "columns": [
+      "row_id",
+      "sensor_node_id",
+      "field_zone",
+      "latitude",
+      "longitude"
+    ]
+  },
+  "script": {
+    "name": "phase1_data_prep.py",
+    "version": "1.0"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "generated_at": "2026-12-22T21:56:37",
+  "outputs": {
+    "data_clean.csv": "7a30287caa6bcfd0a0ab29f6fec3570daf08a7df440e447b7e1dbe3a76e77eff",
+    "data_metadata.csv": "348148a96772e955b1a98307c756b5eca39ce83810f80003d74614f90e2d7ba1",
+    "cleaning_decisions.csv": "5f6467834f17ff9e1b32033675669eb58529898b5a7c78a02af72213b02db7e7",
+    "class_distribution.csv": "753eee17ab0e4f93c3b1650f237822de719ebf997d7449d68b514878e7d5ddba",
+    "data_quality_report.csv": "ea65c504957877cbeebee9345a815b9ed24f92780b6fc4380fc673dd814adf6c"
+  }
+}
